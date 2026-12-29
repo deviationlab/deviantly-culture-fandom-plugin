@@ -1,0 +1,22 @@
+{
+  "name": "deviantly-culture-fandom",
+  "displayName": "Deviantly \u2013 Culture & Fandom",
+  "version": "0.1.0",
+  "description": "Track trending anime (AniList), most-played games (Steam), music charts (Deezer), and fandom heat via Wikipedia pageviews and viral videos.",
+  "author": {
+    "name": "Deviantly",
+    "url": "https://deviantly.ai/claude"
+  },
+  "homepage": "https://deviantly.ai/claude",
+  "license": "MIT",
+  "keywords": [
+    "culture",
+    "fandom",
+    "anime",
+    "anilist",
+    "steam",
+    "deezer",
+    "wikipedia",
+    "music"
+  ]
+}
