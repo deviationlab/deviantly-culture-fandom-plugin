@@ -1,16 +1,17 @@
 {
   "name": "deviantly-culture-fandom",
-  "displayName": "Deviantly – Culture & Fandom",
-  "version": "1.0.0",
+  "displayName": "Hypecat - Culture & Fandom",
+  "version": "1.0.1",
   "description": "Track live entertainment and pop culture momentum in Claude: trending anime (AniList), movies and TV shows (TMDB), most-played Steam games and weekly rank movers, country and global music charts (Apple Music & Deezer), daily top Wikipedia articles, and fandom heat across short-form video.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "repository": "https://github.com/deviationlab/deviantly-culture-fandom-plugin",
+  "repository": "https://github.com/deviationlab/hypecat-claude-plugin",
   "license": "MIT",
   "keywords": [
+    "hypecat",
     "culture",
     "fandom",
     "pop-culture",

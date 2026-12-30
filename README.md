@@ -1,8 +1,8 @@
-# Deviantly – Culture & Fandom for Claude
+# Hypecat - Culture & Fandom for Claude
 
 **See what people are watching, playing, listening to, and obsessing over right now.**
 
-Deviantly Culture & Fandom brings live anime trends (AniList), movies and TV (TMDB), most-played Steam games, global and country music charts (Apple Music & Deezer), Wikipedia daily tops, and fandom heat across short-form video into Claude.
+Hypecat (by Deviantly) brings live anime trends (AniList), movies and TV (TMDB), most-played Steam games, global and country music charts (Apple Music & Deezer), Wikipedia daily tops, and fandom heat across short-form video into Claude.
 
 [Website](https://deviantly.ai) · [Open the app](https://app.deviantly.ai) · [Plans](https://deviantly.ai/pricing) · [Docs](https://mcp.deviantly.ai/docs) · [Support](https://deviantly.ai/claude/support) · [Privacy](https://deviantly.ai/privacy)
 
@@ -29,7 +29,7 @@ Anime, movie, gaming, and music fans, pop-culture writers, community managers, c
 
 ## How to use
 
-1. Enable **Deviantly – Culture & Fandom** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install deviantly-culture-fandom --marketplace deviationlab/deviantly-culture-fandom-plugin`) and sign in with your Deviantly account via OAuth.
+1. Enable **Hypecat - Culture & Fandom** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install deviantly-culture-fandom --marketplace deviationlab/hypecat-claude-plugin`) and sign in with your Deviantly account via OAuth.
 2. Free accounts include 5 data lookups per day, resetting at 00:00 UTC; see [Plans](https://deviantly.ai/pricing) for higher limits.
 3. Ask about anime, games, music charts, Wikipedia spikes, or any fandom in plain language.
 
