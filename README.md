@@ -35,7 +35,7 @@ Anime, movie, gaming, and music fans, pop-culture writers, community managers, c
 
 ## Good to know
 
-- Pass ISO-2 country codes (such as `US` or `VN`) for Apple Music country charts, and full English country names (such as `United States` or `Vietnam`) for short-form video filters.
+- Use ISO-2 country codes (such as `US` or `VN`) for Apple Music country charts, and full English country names (such as `United States` or `Vietnam`) for short-form video filters.
 - AniList anime data is always available; movie and TV listings are included when enabled on the hosted server.
 - Many trending entertainment titles are trademarked or copyrighted properties—verify licensing before commercial use.
 
