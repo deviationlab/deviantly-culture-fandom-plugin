@@ -1,22 +1,30 @@
 {
   "name": "deviantly-culture-fandom",
   "displayName": "Deviantly \u2013 Culture & Fandom",
-  "version": "0.1.0",
-  "description": "Track trending anime (AniList), most-played games (Steam), music charts (Deezer), and fandom heat via Wikipedia pageviews and viral videos.",
+  "version": "1.0.0",
+  "description": "Track live entertainment and pop culture momentum in Claude: trending anime (AniList), movies and TV shows (TMDB), most-played Steam games and weekly rank movers, country and global music charts (Apple Music & Deezer), daily top Wikipedia articles, and fandom heat across short-form video.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
+  "privacyPolicyUrl": "https://deviantly.ai/privacy",
+  "repository": "https://github.com/deviationlab/deviantly-culture-fandom-plugin",
   "license": "MIT",
   "keywords": [
     "culture",
     "fandom",
+    "pop-culture",
     "anime",
     "anilist",
+    "movies",
+    "tmdb",
+    "gaming",
     "steam",
+    "music-charts",
+    "apple-music",
     "deezer",
     "wikipedia",
-    "music"
+    "claude-plugin"
   ]
 }
