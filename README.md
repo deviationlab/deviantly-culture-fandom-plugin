@@ -10,7 +10,7 @@ Deviantly Culture & Fandom brings live anime trends (AniList), movies and TV (TM
 
 | Skill | Use it to | Try asking |
 | --- | --- | --- |
-| `what-to-watch` | Discover trending anime on AniList (plus movies and TV when TMDB is enabled) | *"What anime are trending right now and worth watching?"* |
+| `what-to-watch` | Discover trending anime on AniList (plus movies and TV when available) | *"What anime are trending right now and worth watching?"* |
 | `what-to-play` | Track top most-played Steam games and week-over-week rank movers | *"What are the most-played Steam games and biggest rank risers this week?"* |
 | `music-chart` | Check country Apple Music charts or global Deezer rising tracks | *"Show today's top rising songs on the Vietnam music chart."* |
 | `fandom-check` | Measure a fandom's heat via daily Wikipedia pageviews and related short-form videos | *"Check how hot the 'Solo Leveling' fandom is over the last 30 days."* |
@@ -36,7 +36,7 @@ Anime, movie, gaming, and music fans, pop-culture writers, community managers, c
 ## Good to know
 
 - Pass ISO-2 country codes (such as `US` or `VN`) for Apple Music country charts, and full English country names (such as `United States` or `Vietnam`) for short-form video filters.
-- Movie and TV listings require server-side TMDB configuration; AniList anime data is always available.
+- AniList anime data is always available; movie and TV listings are included when enabled on the hosted server.
 - Many trending entertainment titles are trademarked or copyrighted properties—verify licensing before commercial use.
 
 ## Data and privacy
